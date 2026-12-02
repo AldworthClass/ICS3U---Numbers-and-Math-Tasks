@@ -4,6 +4,14 @@
     {
         static void Main(string[] args)
         {
+            // 5 Math Class examples:
+            Console.WriteLine(Math.Pow(4, 5));
+            Console.WriteLine(Math.Round(2.5/3, 4));
+            Console.WriteLine(Math.Sqrt(25));
+            Console.WriteLine((10 + 2) * 5);
+            Console.WriteLine(Math.Pow(125, 1/3));
+
+
             Console.WriteLine("ICS3U Topic 2 - Numbers and Math Tasks Solutions");
             Console.WriteLine("Task 1");
             Console.WriteLine("You earned " + (8 * 21).ToString("C"));
