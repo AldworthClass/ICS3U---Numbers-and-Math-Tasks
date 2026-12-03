@@ -36,6 +36,12 @@
             Console.WriteLine("There are " + (5 * 12 + 6) * 2.54 + " centimeters in 5'6\""); 
             Console.WriteLine();
 
+            Console.WriteLine("Task 6");
+            Console.WriteLine();
+            Console.WriteLine("Tina gets " + (137 % 12) + " worms.");
+            // We do integer division here because we are not going to give people percentages of worms
+            Console.WriteLine("Each friend gets " + (137 / 12) + " worms.");
+            Console.WriteLine();
 
         }
     }
